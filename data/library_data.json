@@ -1,0 +1,42 @@
+{
+    "members": [
+        {
+            "id": "13",
+            "name": "Farida"
+        },
+        {
+            "id": "15",
+            "name": "Safiya"
+        }
+    ],
+    "resources": [
+        {
+            "id": "1",
+            "title": "Crime And Punishment",
+            "type": "Book"
+        },
+        {
+            "id": "2",
+            "title": "The Metamorphosis",
+            "type": "Book"
+        }
+    ],
+    "loans": [
+        {
+            "member_id": "13",
+            "resource_id": "1",
+            "returned": false,
+            "issue_date": "2026-11-27",
+            "due_date": "2026-12-11",
+            "fine": 0
+        },
+        {
+            "member_id": "15",
+            "resource_id": "2",
+            "returned": true,
+            "issue_date": "2026-11-27",
+            "due_date": "2026-12-11",
+            "fine": 0
+        }
+    ]
+}
